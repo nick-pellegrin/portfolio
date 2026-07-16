@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { AnimatedGrid } from "@/components/ui/animated-grid";
-import { GradientHeading } from "@/components/ui/gradient-heading";
+import { AccentHeading } from "@/components/ui/accent-heading";
 import { ProjectCard } from "@/components/ui/project-card";
 import type { Project } from "@/app/projects";
 
@@ -93,9 +93,9 @@ export function FilteredGrid({ id, title, description, items }: Props) {
   };
 
   return (
-    <section id={id} className="py-16 sm:py-20 scroll-mt-16">
+    <section id={id} className="py-24 sm:py-32 scroll-mt-16">
       <div className="mb-6">
-        <GradientHeading>{title}</GradientHeading>
+        <AccentHeading>{title}</AccentHeading>
         <p className="mt-2 text-sm text-zinc-600 dark:text-neutral-400">
           {description}
         </p>
@@ -106,7 +106,7 @@ export function FilteredGrid({ id, title, description, items }: Props) {
             inputRef.current?.focus();
             setOpen(true);
           }}
-          className="flex flex-wrap items-center gap-2 rounded-full border border-zinc-300 bg-white px-5 py-2 focus-within:border-zinc-500 dark:border-neutral-700 dark:bg-neutral-900 dark:focus-within:border-neutral-500"
+          className="flex flex-wrap items-center gap-2 rounded-full border border-zinc-300 bg-white px-5 py-2 transition focus-within:border-zinc-300 focus-within:ring-4 focus-within:ring-[var(--primary-color)]/10 dark:border-neutral-700 dark:bg-neutral-900 dark:focus-within:border-neutral-500 dark:focus-within:ring-[var(--primary-color)]/15"
         >
           {selected.map((tag) => (
             <span

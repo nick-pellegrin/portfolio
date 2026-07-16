@@ -12,7 +12,7 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            className="hover:text-zinc-900 dark:hover:text-neutral-50"
+            className="hover:text-[var(--primary-color)] dark:hover:text-[var(--primary-color)]"
           >
             <GithubIcon className="h-4 w-4" />
           </a>
@@ -21,7 +21,7 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Kaggle"
-            className="hover:text-zinc-900 dark:hover:text-neutral-50"
+            className="hover:text-[var(--primary-color)] dark:hover:text-[var(--primary-color)]"
           >
             <KaggleIcon className="h-4 w-4" />
           </a>
@@ -30,14 +30,14 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
-            className="hover:text-zinc-900 dark:hover:text-neutral-50"
+            className="hover:text-[var(--primary-color)] dark:hover:text-[var(--primary-color)]"
           >
             <LinkedinIcon className="h-4 w-4" />
           </a>
           <a
             href="mailto:nickpellegrin.np@gmail.com"
             aria-label="Email"
-            className="hover:text-zinc-900 dark:hover:text-neutral-50"
+            className="hover:text-[var(--primary-color)] dark:hover:text-[var(--primary-color)]"
           >
             <Mail className="h-4 w-4" />
           </a>

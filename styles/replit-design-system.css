@@ -1,0 +1,447 @@
+/* ==========================================================
+   Replit-Inspired Design System
+   Version 1.0
+   ========================================================== */
+
+/* -------------------- */
+/* Fonts */
+/* -------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap');
+
+:root{
+
+    /* ---------- Colors ---------- */
+
+    --bg:#F8F5F2;
+    --surface:#FFFFFF;
+
+    --surface-2:#FBFAF8;
+
+    --border:#E7E3DE;
+
+    --text:#2F3137;
+    --text-light:#626773;
+    --text-muted:#8B919C;
+
+    --primary:#F26A3D;
+    --primary-hover:#E65928;
+
+    --success:#16A34A;
+
+    /* ---------- Radius ---------- */
+
+    --radius-xs:8px;
+    --radius-sm:12px;
+    --radius-md:16px;
+    --radius-lg:22px;
+    --radius-xl:28px;
+    --radius-pill:999px;
+
+    /* ---------- Shadows ---------- */
+
+    --shadow-xs:
+        0 1px 2px rgba(0,0,0,.03);
+
+    --shadow-sm:
+        0 4px 10px rgba(0,0,0,.05);
+
+    --shadow-md:
+        0 12px 32px rgba(0,0,0,.07);
+
+    /* ---------- Spacing ---------- */
+
+    --space-1:4px;
+    --space-2:8px;
+    --space-3:12px;
+    --space-4:16px;
+    --space-5:24px;
+    --space-6:32px;
+    --space-7:48px;
+    --space-8:64px;
+    --space-9:96px;
+    --space-10:128px;
+
+    /* ---------- Width ---------- */
+
+    --content-width:1200px;
+
+    /* ---------- Animation ---------- */
+
+    --transition-fast:.15s ease;
+    --transition:.22s ease;
+    --transition-slow:.35s ease;
+}
+
+/* ==========================================================
+   Global
+   ========================================================== */
+
+*,
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    margin:0;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    font-family:
+        "Geist",
+        Inter,
+        system-ui,
+        sans-serif;
+
+    font-size:16px;
+
+    line-height:1.6;
+
+    -webkit-font-smoothing:antialiased;
+}
+
+/* ==========================================================
+   Layout
+   ========================================================== */
+
+.container{
+
+    width:min(100% - 64px,var(--content-width));
+
+    margin:auto;
+}
+
+.section{
+
+    padding:96px 0;
+}
+
+/* ==========================================================
+   Typography
+   ========================================================== */
+
+h1{
+
+    font-size:clamp(3.5rem,8vw,5.2rem);
+
+    font-weight:500;
+
+    letter-spacing:-0.055em;
+
+    line-height:.98;
+
+    margin:0;
+}
+
+h2{
+
+    font-size:clamp(2.2rem,5vw,3.3rem);
+
+    font-weight:500;
+
+    letter-spacing:-0.045em;
+
+    line-height:1.05;
+
+    margin:0 0 20px;
+}
+
+h3{
+
+    font-size:1.45rem;
+
+    font-weight:500;
+
+    letter-spacing:-.03em;
+}
+
+p{
+
+    color:var(--text-light);
+
+    max-width:65ch;
+}
+
+.small{
+
+    font-size:.92rem;
+
+    color:var(--text-muted);
+}
+
+/* ==========================================================
+   Links
+   ========================================================== */
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+    transition:var(--transition);
+}
+
+a:hover{
+
+    color:var(--primary);
+}
+
+/* ==========================================================
+   Buttons
+   ========================================================== */
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:.6rem;
+
+    padding:14px 24px;
+
+    border-radius:999px;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-weight:500;
+
+    font-size:.96rem;
+
+    transition:var(--transition);
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:white;
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-hover);
+
+    transform:translateY(-1px);
+}
+
+.btn-secondary{
+
+    background:white;
+
+    border:1px solid var(--border);
+}
+
+.btn-secondary:hover{
+
+    background:#fafafa;
+}
+
+/* ==========================================================
+   Cards
+   ========================================================== */
+
+.card{
+
+    background:white;
+
+    border:1px solid var(--border);
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    transition:var(--transition);
+
+    box-shadow:var(--shadow-xs);
+}
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:var(--shadow-md);
+}
+
+.card-image{
+
+    aspect-ratio:16/9;
+
+    overflow:hidden;
+}
+
+.card-image img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.45s ease;
+}
+
+.card:hover img{
+
+    transform:scale(1.03);
+}
+
+.card-content{
+
+    padding:28px;
+}
+
+/* ==========================================================
+   Tags
+   ========================================================== */
+
+.tag{
+
+    display:inline-flex;
+
+    padding:6px 14px;
+
+    border-radius:999px;
+
+    border:1px solid var(--border);
+
+    background:white;
+
+    font-size:.82rem;
+
+    color:var(--text-light);
+
+    transition:var(--transition);
+}
+
+.tag:hover{
+
+    background:#F6F4F1;
+}
+
+/* ==========================================================
+   Inputs
+   ========================================================== */
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:18px 22px;
+
+    border-radius:18px;
+
+    border:1px solid var(--border);
+
+    background:white;
+
+    font:inherit;
+
+    transition:var(--transition);
+}
+
+input:focus,
+textarea:focus{
+
+    outline:none;
+
+    border-color:#D7D2CC;
+
+    box-shadow:
+        0 0 0 4px rgba(242,106,61,.08);
+}
+
+/* ==========================================================
+   Navigation
+   ========================================================== */
+
+nav{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:24px 0;
+}
+
+/* ==========================================================
+   Hero
+   ========================================================== */
+
+.hero{
+
+    min-height:75vh;
+
+    display:grid;
+
+    place-items:center;
+
+    text-align:center;
+}
+
+.hero p{
+
+    margin:auto;
+
+    margin-top:18px;
+}
+
+/* ==========================================================
+   Grid
+   ========================================================== */
+
+.grid{
+
+    display:grid;
+
+    gap:32px;
+}
+
+.grid-2{
+
+    grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+}
+
+.grid-3{
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+}
+
+/* ==========================================================
+   Utilities
+   ========================================================== */
+
+.text-muted{
+
+    color:var(--text-muted);
+}
+
+.surface{
+
+    background:white;
+}
+
+.rounded{
+
+    border-radius:22px;
+}
+
+.shadow{
+
+    box-shadow:var(--shadow-sm);
+}

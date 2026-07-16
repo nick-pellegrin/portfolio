@@ -15,27 +15,28 @@
    ----------------------------------------------------------------------------- */
 
 :root {
-  --background: #faf9f5;
-  --foreground: #171717;
+  /* Warm "paper" surface from the Replit-inspired design system. */
+  --background: #faf6f1;
+  --foreground: #2f3137;
   /* Main accent used throughout the site (also the scroll-expanding backdrop
      behind the hero). Accepts any <background> shorthand value (solid color,
      gradient, image url, etc.). */
-  /* --primary-color: linear-gradient(135deg, #ff9666 0%, #ff9d83 100%); */
-  --primary-color: linear-gradient(135deg, #ff8555 0%, #fc8165 100%);
+  /* --primary-color: linear-gradient(135deg, #ff8555 0%, #fc8165 100%); */
+  --primary-color: #ff3c00;
+  --primary-hover: #e63600;
 }
 
 .dark {
   --background: #0a0a0a;
   --foreground: #ededed;
-  /* --primary-color: linear-gradient(135deg, #e37b4b 0%, #de7c62 100%); */
-  /* --primary-color: linear-gradient(135deg, #fc773a 0%, #fc7e57 100%); */
 }
 
 
 /* -----------------------------------------------------------------------------
    2. FONT FAMILIES
    next/font loads Geist in app/layout.tsx and exposes it on <html> as
-   --font-geist-sans / --font-geist-mono. Re-point these to swap fonts site-wide.
+   --font-geist-sans / --font-geist-mono. Body copy and headings (h1–h6, wired
+   in app/globals.css) both use Geist. Re-point these to swap fonts site-wide.
    Tailwind utilities: font-sans, font-mono.
    ----------------------------------------------------------------------------- */
 
@@ -49,36 +50,28 @@
    3. ZINC SCALE  (neutral palette)
    Overrides Tailwind's built-in zinc so every bg-zinc-*, text-zinc-*,
    border-zinc-* utility — including dark: and /opacity variants — resolves
-   to these values.
-
-   Where each shade appears in the site:
-     zinc-50   text on dark surfaces; primary button text (dark mode)
-     zinc-100  secondary button hover (light mode)
-     zinc-200  borders in light mode (cards, buttons, tags, navbar/footer)
-     zinc-300  card border on hover (light mode)
-     zinc-400  muted body copy (dark mode)
-     zinc-500  muted body copy; idle social icons (light mode)
-     zinc-600  main paragraph text (light mode)
-     zinc-700  primary button hover (light mode)
-     zinc-800  borders in dark mode (cards, buttons, tags, navbar/footer);
-               card border on hover (dark mode, via zinc-700)
-     zinc-900  primary button bg (light); headings (light mode);
-               primary button text (dark mode); secondary button hover (dark)
-     zinc-950  card + navbar surface in dark mode
+   to these values. Retinted from cool gray to the WARM neutrals of the
+   Replit-inspired design system so the whole light theme reads warm without
+   touching component markup. Key anchors map to the DS tokens:
+     zinc-900 → --text        (#2F3137)
+     zinc-600 → --text-light  (#626773)
+     zinc-500 → --text-muted  (#8B919C)
+     zinc-200 → --border      (#E7E3DE)
+     zinc-100 → warm hover surface;  zinc-50 → --surface-2 (#FBFAF8)
    ----------------------------------------------------------------------------- */
 
 @theme {
-  --color-zinc-50:  #fafafa;
-  --color-zinc-100: #f4f4f5;
-  --color-zinc-200: #e4e4e7;
-  --color-zinc-300: #d4d4d8;
-  --color-zinc-400: #a1a1aa;
-  --color-zinc-500: #71717a;
-  --color-zinc-600: #52525b;
-  --color-zinc-700: #3f3f46;
-  --color-zinc-800: #27272a;
-  --color-zinc-900: #18181b;
-  --color-zinc-950: #09090b;
+  --color-zinc-50:  #fbfaf8;
+  --color-zinc-100: #f2eee8;
+  --color-zinc-200: #e7e3de;
+  --color-zinc-300: #d7d2cc;
+  --color-zinc-400: #aaa49b;
+  --color-zinc-500: #8b919c;
+  --color-zinc-600: #626773;
+  --color-zinc-700: #4e535c;
+  --color-zinc-800: #3a3d44;
+  --color-zinc-900: #2f3137;
+  --color-zinc-950: #232428;
 }
 
 

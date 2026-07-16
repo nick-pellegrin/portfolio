@@ -9,7 +9,7 @@ type Props = {
 };
 
 const DEFAULT_GRID =
-  "grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3";
+  "grid grid-cols-1 gap-x-8 gap-y-16 sm:grid-cols-2 md:grid-cols-3";
 
 // Number of columns the cascade is tuned for. Used to flip the stagger
 // for the reverse animation so the wave travels right-to-left on exit.
